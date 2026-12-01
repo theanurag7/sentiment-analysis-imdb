@@ -23,5 +23,3 @@ User Input → Python ML Model → Positive/Negative
 - `sentimentanalysis.py` — Main ML training code
 - `save_model.py` — Saves trained model to disk
 - `predict_only.py` — Loads model and predicts sentiment
-- `SentimentController.cs` — .NET API endpoint
-- `Program.cs` — .NET app startup
