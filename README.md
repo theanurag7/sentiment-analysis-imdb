@@ -1,7 +1,7 @@
 # Sentiment Analysis System
 
 Binary sentiment classification on 50,000 IMDB movie reviews 
-using an ensemble of 5 ML models, exposed via ASP.NET Core Web API.
+using an ensemble of 5 ML models.
 
 ## 🎯 Accuracy
 | Model | Accuracy |
@@ -13,11 +13,10 @@ using an ensemble of 5 ML models, exposed via ASP.NET Core Web API.
 | **Voting Classifier** | **90.29% ⭐** |
 
 ## 🏗️ Architecture
-User Input → ASP.NET Core Web API → Python ML Model → Positive/Negative
+User Input → Python ML Model → Positive/Negative
 
 ## 🛠️ Tech Stack
 - **ML:** Python, Scikit-learn, TF-IDF, Voting Classifier
-- **API:** ASP.NET Core Web API (C#)
 - **Dataset:** IMDB 50K Movie Reviews
 
 ## 📁 Project Structure
