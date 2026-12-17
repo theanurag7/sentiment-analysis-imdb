@@ -1,17 +1,4 @@
-"""
-Sentiment Analysis Using Machine Learning
-Group Project- MACHINE LEARNING CONCEPT-2 (CSE 3968)
-SIKSHA ’O’ ANUSANDHAN (Deemed University)
-
-Models included:
-1. Naive Bayes (MultinomialNB)
-2. Logistic Regression
-3. SVM (LinearSVC)
-4. Random Forest
-5. Voting Classifier (Ensemble)
-"""
-
-# 1. IMPORTS
+#1. IMPORTS
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
