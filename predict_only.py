@@ -1,25 +1,9 @@
-"""
-predict_only.py
------------------
-Lean prediction script called by SentimentController.cs via subprocess.
-
-Usage (this is exactly how C# calls it):
-    python predict_only.py "This movie was great!"
-
-IMPORTANT:
-- Prints ONLY "Positive" or "Negative" to stdout (nothing else).
-  The C# controller reads the entire stdout and trims it, so any
-  extra print() statements here would break the API response.
-- Requires sentiment_model.pkl and vectorizer.pkl to already exist
-  in the same folder (created by running save_model.py once).
-"""
-
 import sys
 import re
 import joblib
 import os
 
-# Suppress sklearn warnings so they don't leak into stdout/stderr noise
+# Suppressing sklearn warnings so they don't leak into stdout/stderr noise
 import warnings
 warnings.filterwarnings("ignore")
 
