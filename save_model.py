@@ -1,16 +1,3 @@
-"""
-save_model.py
---------------
-Run this ONCE to train the Voting Classifier on imdb_dataset.csv
-and save the trained model + TF-IDF vectorizer to disk.
-
-After running this, predict_only.py can load the saved files
-instantly without retraining.
-
-Usage:
-    python save_model.py
-"""
-
 import re
 import joblib
 import pandas as pd
